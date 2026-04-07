@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 
 <head>
@@ -18,18 +19,21 @@
                 alt="Netflix">
             <nav>
                 <ul class="nav-links">
-                    <li><a href="https://www.alura.com.br/" class="active">Início</a></li>
-                    <li><a href="https://www.alura.com.br/">Séries</a></li>
-                    <li><a href="https://www.alura.com.br/">Filmes</a></li>
-                    <li><a href="https://www.alura.com.br/">Jogos</a></li>
-                    <li><a href="https://www.alura.com.br/">Bombando</a></li>
-                    <li><a href="https://www.alura.com.br/">Minha lista</a></li>
-                    <li><a href="https://www.alura.com.br/">Melhores da Alura</a></li>
+                    <li><a href="#" class="active">Início</a></li>
+                    <li><a href="#">Séries</a></li>
+                    <li><a href="#">Filmes</a></li>
+                    <li><a href="#">Jogos</a></li>
+                    <li><a href="#">Bombando</a></li>
+                    <li><a href="#">Minha lista</a></li>
+                    <li><a href="#">Em Alta</a></li>
                 </ul>
             </nav>
         </div>
         <div class="navbar-right">
-            <i class="fas fa-search icon"></i>
+            <div class="search-container">
+                <i class="fas fa-search icon" id="search-icon"></i>
+                <input type="text" id="search-input" placeholder="Títulos, gente e gêneros" class="search-input">
+            </div>
             <a href="../index.html" class="kids-link">Seu nome</a>
             <div class="nav-notification">
                 <i class="fas fa-bell icon"></i>
@@ -43,6 +47,9 @@
         </div>
     </header>
 
+    <!-- Hero Banner Container -->
+    <div id="hero-container"></div>
+
     <!-- Sliders Container -->
     <main class="sliders-container" id="main-content">
         <!-- Javascript will inject the rows here -->
@@ -51,28 +58,31 @@
     <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <a href="https://www.alura.com.br/" target="_blank">
-                <p>Imersão Alura AI</p>
+            <a href="#" target="_blank">
+                <p>Netflix Clone</p>
             </a>
             <ul class="footer-links">
-                <li><a href="https://www.alura.com.br/" target="_blank">Perguntas frequentes</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Centro de ajuda</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Conta</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Imprensa</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Relações com investidores</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Carreiras</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Formas de assistir</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Termos de uso</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Privacidade</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Preferências de cookies</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Informações corporativas</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Entre em contato</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Teste de velocidade</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Avisos legais</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Só na Netflix</a></li>
+                <li><a href="#" target="_blank">Perguntas frequentes</a></li>
+                <li><a href="#" target="_blank">Centro de ajuda</a></li>
+                <li><a href="#" target="_blank">Conta</a></li>
+                <li><a href="#" target="_blank">Imprensa</a></li>
+                <li><a href="#" target="_blank">Relações com investidores</a></li>
+                <li><a href="#" target="_blank">Carreiras</a></li>
+                <li><a href="#" target="_blank">Formas de assistir</a></li>
+                <li><a href="#" target="_blank">Termos de uso</a></li>
+                <li><a href="#" target="_blank">Privacidade</a></li>
+                <li><a href="#" target="_blank">Preferências de cookies</a></li>
+                <li><a href="#" target="_blank">Informações corporativas</a></li>
+                <li><a href="#" target="_blank">Entre em contato</a></li>
+                <li><a href="#" target="_blank">Teste de velocidade</a></li>
+                <li><a href="#" target="_blank">Avisos legais</a></li>
+                <li><a href="#" target="_blank">Só na Netflix</a></li>
             </ul>
         </div>
     </footer>
+
+    <!-- Modal Container -->
+    <div id="modal-container"></div>
 
     <script type="module" src="js/main.js"></script>
 </body>

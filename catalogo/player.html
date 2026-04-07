@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistir - Netlura</title>
+    <link rel="stylesheet" href="player.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="player-container">
+        <a href="catalogo.html" class="back-btn"><i class="fas fa-arrow-left"></i> Voltar à Navegação</a>
+        <iframe id="video-frame" src="" frameborder="0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>
+    </div>
+
+    <script>
+        // Get the video ID from the URL parameters
+        const urlParams = new URLSearchParams(window.location.search);
+        const videoId = urlParams.get('v');
+        
+        if (videoId) {
+            const iframe = document.getElementById('video-frame');
+            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&fs=1`;
+        } else {
+            alert('Vídeo não encontrado!');
+            window.location.href = 'catalogo.html';
+        }
+    </script>
+</body>
+</html>

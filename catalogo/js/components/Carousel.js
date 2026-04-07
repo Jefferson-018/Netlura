@@ -19,6 +19,16 @@ export function createCarousel(category) {
     header.appendChild(indicators);
     section.appendChild(header);
 
+    // Wrapper for row and arrows
+    const wrapper = document.createElement('div');
+    wrapper.className = 'slider-wrapper';
+
+    // Left Arrow
+    const btnLeft = document.createElement('button');
+    btnLeft.className = 'slider-btn slider-btn-left';
+    btnLeft.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    // Movie Row
     const row = document.createElement('div');
     row.className = 'movie-row';
 
@@ -27,6 +37,24 @@ export function createCarousel(category) {
         row.appendChild(card);
     });
 
-    section.appendChild(row);
+    // Right Arrow
+    const btnRight = document.createElement('button');
+    btnRight.className = 'slider-btn slider-btn-right';
+    btnRight.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    // Mount logic
+    wrapper.appendChild(btnLeft);
+    wrapper.appendChild(row);
+    wrapper.appendChild(btnRight);
+    
+    // Add Scroll Listeners
+    btnLeft.addEventListener('click', () => {
+        row.scrollBy({ left: -window.innerWidth / 1.5, behavior: 'smooth' });
+    });
+    btnRight.addEventListener('click', () => {
+        row.scrollBy({ left: window.innerWidth / 1.5, behavior: 'smooth' });
+    });
+
+    section.appendChild(wrapper);
     return section;
 }
